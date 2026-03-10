@@ -1,0 +1,7 @@
+*.asv
+*.m~
+*.mex*
+*.fig
+*.pdf
+*.log
+.DS_Store
